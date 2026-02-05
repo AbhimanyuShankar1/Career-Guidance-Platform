@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Class 10 - Career Guidance & Course Recommendation</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-logo">
+          <img src="abhimanyu-logo.png" alt="Abhimanyu" class="logo-image" />
+        </div>
+        <div>
+          <h1>Class 10 - Career Guidance</h1>
+          <p class="subtitle">Explore streams and career paths after Class 10</p>
+        </div>
+      </div>
+      <a href="index.html" class="back-link">← Back to Home</a>
+    </header>
+
+    <main class="app-main">
+      <section class="card layout vertical">
+        <div class="layout-left">
+          <h2 class="step-title">Select your stream / background</h2>
+          <p class="section-hint">Select the stream you are considering after Class 10 to explore detailed information.</p>
+          <div class="stream-cards">
+            <a href="10th-science-pcm.html" class="stream-card">
+              <div class="stream-card-image">
+                <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=400&q=80" alt="Science PCM" />
+              </div>
+              <h3 class="stream-card-title">Science (PCM)</h3>
+              <p class="stream-card-desc">Physics, Chemistry, Mathematics - Engineering & Technology</p>
+            </a>
+
+            <a href="10th-science-pcb.html" class="stream-card">
+              <div class="stream-card-image">
+                <img src="Biology.jpg" alt="Science PCB" />
+              </div>
+              <h3 class="stream-card-title">Science (PCB)</h3>
+              <p class="stream-card-desc">Physics, Chemistry, Biology - Medical & Life Sciences</p>
+            </a>
+
+            <a href="10th-commerce.html" class="stream-card">
+              <div class="stream-card-image">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&q=80" alt="Commerce" />
+              </div>
+              <h3 class="stream-card-title">Commerce</h3>
+              <p class="stream-card-desc">Finance, Business, and Management careers</p>
+            </a>
+
+            <a href="10th-arts.html" class="stream-card">
+              <div class="stream-card-image">
+                <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&q=80" alt="Arts Humanities" />
+              </div>
+              <h3 class="stream-card-title">Arts / Humanities</h3>
+              <p class="stream-card-desc">Creative arts, social sciences, and public service</p>
+            </a>
+          </div>
+
+          <div id="info-section" class="section hidden">
+            <h2 class="step-title">Overview & Guidance</h2>
+            <div id="info-content" class="info-content"></div>
+          </div>
+
+          <section id="roadmap-section" class="section hidden">
+            <h2 class="step-title">Skill Roadmap & Future Scope</h2>
+            <div id="roadmap-content" class="roadmap-content"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="10th.js"></script>
+</body>
+</html>

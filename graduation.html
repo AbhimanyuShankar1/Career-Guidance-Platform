@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Graduation - Career Guidance & Course Recommendation</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-logo">
+          <img src="abhimanyu-logo.png" alt="Abhimanyu" class="logo-image" />
+        </div>
+        <div>
+          <h1>Graduation - Career Guidance</h1>
+          <p class="subtitle">Find postgraduate programs and advanced career paths</p>
+        </div>
+      </div>
+      <a href="index.html" class="back-link">← Back to Home</a>
+    </header>
+
+    <main class="app-main">
+      <section class="card layout vertical">
+        <div class="layout-left">
+          <h2 class="step-title">Post-Graduation Paths</h2>
+          <p class="section-hint">Explore detailed information about postgraduate programs and advanced career opportunities.</p>
+          <div class="stream-cards stream-cards-compact">
+            <a href="graduation-pg.html" class="stream-card stream-card-compact">
+              <div class="stream-card-image stream-card-image-compact">
+                <img src="ClassisBookStackx.webp" alt="Post Graduation" />
+              </div>
+              <h3 class="stream-card-title">After Graduation</h3>
+              <p class="stream-card-desc">Masters, Professional Courses, and Advanced Career Paths</p>
+            </a>
+          </div>
+
+          <div id="info-section" class="section hidden">
+            <h2 class="step-title">Overview & Guidance</h2>
+            <div id="info-content" class="info-content"></div>
+          </div>
+
+          <section id="courses-section" class="section hidden">
+            <h2 class="step-title">Recommended Courses & Paths</h2>
+            <div id="courses-content" class="courses-content"></div>
+          </section>
+
+          <section id="roadmap-section" class="section hidden">
+            <h2 class="step-title">Skill Roadmap & Future Scope</h2>
+            <div id="roadmap-content" class="roadmap-content"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="graduation.js"></script>
+</body>
+</html>
